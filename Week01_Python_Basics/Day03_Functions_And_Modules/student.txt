@@ -1,0 +1,4 @@
+student = {
+    "name": "철수",
+    "score": 85
+}

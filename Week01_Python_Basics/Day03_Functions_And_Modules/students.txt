@@ -1,0 +1,5 @@
+students = [
+    {"name": "철수", "score": 85},
+    {"name": "영희", "score": 92},
+    {"name": "민수", "score": 75}
+]
