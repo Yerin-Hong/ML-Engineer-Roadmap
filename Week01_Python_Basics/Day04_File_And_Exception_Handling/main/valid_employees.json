@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Kim",
+        "age": 25,
+        "salary": 3000
+    },
+    {
+        "name": "Lee",
+        "age": 30,
+        "salary": 4000
+    },
+    {
+        "name": "Park",
+        "age": 28,
+        "salary": 3500
+    },
+    {
+        "name": "Choi",
+        "age": 35,
+        "salary": 5000
+    },
+    {
+        "name": "Jung",
+        "age": 22,
+        "salary": 2800
+    }
+]
