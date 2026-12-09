@@ -56,7 +56,7 @@ for employee in employees:
         print(f"실제 오류 내용: {e}")
     
 # 데이터 리스트에 나눠 담기
-    if validate_employee(employee) == True:
+    if validate_employee(employee):
         valid_employees.append(employee)
     else:
         invalid_employees.append(employee)

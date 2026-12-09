@@ -88,7 +88,7 @@ valid_employees = []
 invalid_employees = []
 
 for emp in employees:
-    if validate_employee(emp) == True:   # if validate_employee(emp): 이거랑 동일(이미 함수가 True or False를 반환하기 때문)
+    if validate_employee(emp):  
         valid_employees.append(emp)
     else:
         invalid_employees.append(emp)

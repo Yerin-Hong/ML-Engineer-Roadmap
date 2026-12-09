@@ -6,7 +6,8 @@ import json
 
 BASE_DIR = Path(__file__).resolve().parent     
 # Path(__file__): 현재 Python의 파일 경로 / .resolve(): 절대경로로 변환 / .parent: 현재 파일이 위치한 폴더
-JSON_PATH = BASE_DIR / "employees.json" 
+DATA_DIR = BASE_DIR.parent / "data"
+JSON_PATH = DATA_DIR / "employees.json" 
 
 # Json 파일 읽고, 데이터 불러오기
 with open(JSON_PATH, "r", encoding = "utf-8") as file:

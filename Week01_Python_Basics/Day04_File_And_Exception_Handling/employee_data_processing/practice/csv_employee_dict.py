@@ -8,7 +8,8 @@ def load_employees():
     employees = []
 
     # CSV 파일 읽기 코드
-    BASE_DIR = Path(__file__).resolve().parent     # Path(__file__): 현재 Python의 파일 경로 / .resolve(): 절대경로로 변환 / .parent: 현재 파일이 위치한 폴더
+    BASE_DIR = Path(__file__).resolve().parent
+    BASE_DIR = BASE_DIR.parent / "data"
     CSV_PATH = BASE_DIR / "employees.csv"  
 
     with open(CSV_PATH, "r", encoding = "utf-8") as file:

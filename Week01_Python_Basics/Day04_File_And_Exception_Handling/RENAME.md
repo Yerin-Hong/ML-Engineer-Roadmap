@@ -34,4 +34,4 @@
 5. 추후 복습할 내용
 - try-except의 실행 흐름과 예외 종류별 처리 방법
 - isinstance()를 활용한 데이터 타입 검증 및 bool과 int의 상속 관계
-- SON 파일 읽기(json.load())와 쓰기(json.dump())의 차이
+- JSON 파일 읽기(json.load())와 쓰기(json.dump())의 차이

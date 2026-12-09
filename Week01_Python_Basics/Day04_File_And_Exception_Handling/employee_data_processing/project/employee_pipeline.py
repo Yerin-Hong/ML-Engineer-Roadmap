@@ -4,12 +4,17 @@ import csv
 from pathlib import Path
 import json
 
+# 파일 경로 설정
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR.parent / "data"
+
+CSV_PATH = DATA_DIR / "employees.csv"
+VALID_PATH = DATA_DIR / "valid_employees.json"
+INVALID_PATH = DATA_DIR / "invalid_employees.json"
+
 # 각 행을 리스트에 저장하는 함수  
 def load_employees():
     employees = []  
-
-    BASE_DIR = Path(__file__).resolve().parent
-    CSV_PATH = BASE_DIR / "main" / "employees.csv"
 
     with open(CSV_PATH, "r", encoding = "utf-8") as file:
         reader = csv.DictReader(file)
@@ -42,6 +47,7 @@ def convert_employee_data(employees):
 
     return valid_employees, invalid_employees
 
+# 직원 데이터 유효성 검증 함수
 def validate_employee(employee):
     required_key = ['name', 'age', 'salary']        # 필수키
     
@@ -69,21 +75,18 @@ def validate_employee(employee):
     return True
 
 # 함수 실행
+employees = load_employees()
+
 valid_employees, invalid_employees = convert_employee_data(employees)
 
 print(f"변환 성공 직원: {valid_employees}")
 print(f"변환 실패 직원: {invalid_employees}")
 
 # 정상 직원 데이터를 JSON 파일로 저장.
-BASE_DIR = Path(__file__).resolve().parent
-VALID_PATH = BASE_DIR / "main" / "valid_employees.json"
 
 with open(VALID_PATH, "w", encoding='utf-8') as file:
     json.dump(valid_employees, file, ensure_ascii=False, indent=4)
 
 # 비정상 직원 데이터를 JSON 파일에 저장
-BASE_DIR = Path(__file__).resolve().parent
-INVALID_PATH = BASE_DIR / "main" / "invalid_employees.json"
-
 with open(INVALID_PATH, "w", encoding='utf-8') as file:
     json.dump(invalid_employees, file, ensure_ascii=False, indent=4)
