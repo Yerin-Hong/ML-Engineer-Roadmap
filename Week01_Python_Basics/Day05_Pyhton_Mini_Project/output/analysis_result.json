@@ -1,0 +1,14 @@
+{
+    "total_employees": 20,
+    "valid_employees": 17,
+    "excluded_employees": 3,
+    "average_salary": 4788.235294117647,
+    "max_salary": 6100,
+    "min_salary": 3900,
+    "department_average_salary": {
+        "IT": 5033.33,
+        "Marketing": 4375.0,
+        "Sales": 5400.0,
+        "HR": 4033.33
+    }
+}
